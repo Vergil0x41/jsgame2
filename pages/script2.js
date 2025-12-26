@@ -15,7 +15,7 @@ switch (time) { //Первый вариант через группирован�
     case "8":
     case "9":
     case "10":
-        alert(time + " часов")
+        alert(time + " часов утра")
         break;
 
     case "11":
